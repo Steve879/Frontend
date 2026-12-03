@@ -1,0 +1,219 @@
+
+/* CONFIGURACIÓN GENERAL */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    margin: 0;
+}
+
+
+/* CONTENEDOR */
+
+.contenedor-registro {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 15px;
+}
+
+
+/* TARJETA */
+
+.tarjeta-registro {
+    width: 100%;
+    max-width: 750px;
+    background-color: white;
+    padding: 45px;
+    border: 1px solid #e1e7ee;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+
+/* ENCABEZADO */
+
+.encabezado-registro {
+    margin-bottom: 35px;
+}
+
+.volver-inicio {
+    display: inline-block;
+    color: #718096;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.volver-inicio:hover {
+    color: #195487;
+}
+
+.icono-registro {
+    width: 60px;
+    height: 60px;
+    background-color: #eaf2f8;
+    color: #195487;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    font-size: 28px;
+    margin-bottom: 22px;
+}
+
+.encabezado-registro h2 {
+    color: #193b5d;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.encabezado-registro p {
+    color: #718096;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+/* TÍTULOS DE SECCIÓN */
+
+.titulo-seccion {
+    color: #193b5d;
+    font-size: 17px;
+    font-weight: bold;
+    border-bottom: 1px solid #e9edf2;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+
+/* CAMPOS */
+
+.form-label {
+    color: #40536a;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-control,
+.form-select {
+    min-height: 50px;
+    border: 1px solid #dce3ea;
+    border-radius: 8px;
+    padding: 12px 15px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #195487;
+    box-shadow: 0 0 0 3px rgba(25, 84, 135, 0.12);
+}
+
+.texto-ayuda {
+    display: block;
+    color: #718096;
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+
+/* CONTRASEÑAS */
+
+.contenedor-contrasena {
+    position: relative;
+}
+
+.contenedor-contrasena input {
+    padding-right: 55px;
+}
+
+.boton-ver {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: none;
+    color: #195487;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+
+/* BOTÓN DE REGISTRO */
+
+.btn-registrar {
+    min-height: 53px;
+    background-color: #195487;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.btn-registrar:hover {
+    background-color: #123d63;
+    color: white;
+}
+
+
+/* MENSAJES */
+
+.mensaje-registro {
+    display: none;
+    padding: 12px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.mensaje-registro.error {
+    display: block;
+    background-color: #fce8e8;
+    color: #a52a2a;
+}
+
+.mensaje-registro.exito {
+    display: block;
+    background-color: #e2f5e9;
+    color: #21764d;
+}
+
+
+/* PIE */
+
+.pie-registro {
+    text-align: center;
+    border-top: 1px solid #e9edf2;
+    margin-top: 30px;
+    padding-top: 25px;
+}
+
+.pie-registro p {
+    color: #718096;
+    font-size: 14px;
+    margin: 0;
+}
+
+.pie-registro a {
+    color: #195487;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 576px) {
+
+    .tarjeta-registro {
+        padding: 30px 22px;
+    }
+
+    .encabezado-registro h2 {
+        font-size: 24px;
+    }
+
+}

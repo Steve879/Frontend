@@ -1,0 +1,146 @@
+
+body {
+    font-family: Arial, sans-serif;
+    color: #253b53;
+    background-color: #ffffff;
+    margin: 0;
+}
+
+.logo-unah {
+    width: 48px;
+    height: 48px;
+    background-color: #195487;
+    color: white;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.btn-unah {
+    background-color: #195487;
+    color: white;
+    border: 1px solid #195487;
+    padding: 12px 24px;
+    border-radius: 8px;
+}
+
+.btn-unah:hover {
+    background-color: #123d63;
+    color: white;
+}
+
+.seccion-principal {
+    padding: 100px 0;
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+}
+
+.etiqueta-principal {
+    color: #ad842c;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.titulo-principal {
+    font-size: 55px;
+    font-weight: 500;
+    color: #193b5d;
+    max-width: 750px;
+}
+
+.descripcion-principal {
+    font-size: 19px;
+    color: #718096;
+    max-width: 650px;
+    line-height: 1.7;
+}
+
+.tarjeta-periodo {
+    background-color: #f8fafc;
+    border: 1px solid #dce3ea;
+    border-radius: 18px;
+    padding: 35px;
+}
+
+.texto-pequeno {
+    font-size: 12px;
+    font-weight: bold;
+    color: #718096;
+}
+
+.estado-activo {
+    background-color: #dff5e9;
+    color: #21764d;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.lista-servicios p {
+    margin-bottom: 18px;
+    color: #526477;
+}
+
+.lista-servicios i {
+    color: #25815b;
+    margin-right: 10px;
+}
+
+.seccion-servicios {
+    background-color: #f5f7fa;
+    padding: 75px 0;
+}
+
+.tarjeta-servicio {
+    background-color: white;
+    padding: 30px;
+    border: 1px solid #e1e6ec;
+    border-radius: 12px;
+    height: 100%;
+}
+
+.icono-servicio {
+    font-size: 32px;
+    color: #195487;
+}
+
+.tarjeta-servicio h5 {
+    margin-top: 20px;
+    color: #193b5d;
+}
+
+.tarjeta-servicio p {
+    color: #718096;
+}
+
+.footer {
+    background-color: #193b5d;
+    color: white;
+    padding: 30px 0;
+}
+
+@media (max-width: 768px) {
+
+    .seccion-principal {
+        padding: 60px 0;
+    }
+
+    .titulo-principal {
+        font-size: 38px;
+    }
+
+    .descripcion-principal {
+        font-size: 16px;
+    }
+
+    .tarjeta-periodo {
+        padding: 25px;
+    }
+
+}

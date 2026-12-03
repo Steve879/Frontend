@@ -6,20 +6,278 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Sistema Integral de Matrícula | UNAH</title>
 
-    <title>Sistema Integral de Matrícula</title>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <link rel="stylesheet" href="estilos.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 
 <body>
 
-    <h1>Sistema Integral de Matrícula Universitaria</h1>
+    <!-- BARRA DE NAVEGACIÓN -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
 
-    <p>Bienvenido a nuestro sistema.</p>
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+
+                <div class="logo-unah me-2">U</div>
+
+                <div>
+                    <strong>UNAH</strong>
+                    <small class="d-block text-secondary">Sistema de Matrícula</small>
+                </div>
+
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#servicios">Servicios</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#periodo">Período académico</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#ayuda">Ayuda</a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3">
+                        <a href="pantallas/login.html" class="btn btn-unah">
+                            Ingresar
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
 
 
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <section class="seccion-principal">
+
+            <div class="container">
+
+                <div class="row align-items-center">
+
+                    <div class="col-lg-7">
+
+                        <span class="etiqueta-principal">
+                            PORTAL ACADÉMICO
+                        </span>
+
+                        <h1 class="titulo-principal mt-3">
+                            Tu información académica, en un solo lugar.
+                        </h1>
+
+                        <p class="descripcion-principal">
+                            Consulta tu oferta académica, planifica tu carrera
+                            y gestiona tu matrícula de forma rápida y sencilla.
+                        </p>
+
+                        <div class="d-flex flex-wrap gap-3 mt-4">
+
+                            <a href="pantallas/login.html"
+                                class="btn btn-unah btn-lg">
+
+                                Acceso al sistema
+                                <i class="bi bi-arrow-right ms-2"></i>
+
+                            </a>
+
+                            <a href="pantallas/registro_estudiantes.html"
+                                class="btn btn-outline-secondary btn-lg">
+
+                                Registrarme
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- INFORMACIÓN DEL PERÍODO -->
+                    <div class="col-lg-5 mt-5 mt-lg-0" id="periodo">
+
+                        <div class="tarjeta-periodo">
+
+                            <div class="d-flex justify-content-between align-items-center">
+
+                                <span class="texto-pequeno">
+                                    PERÍODO ACADÉMICO
+                                </span>
+
+                                <span class="estado-activo">
+                                    ACTIVO
+                                </span>
+
+                            </div>
+
+                            <h3 class="mt-4">
+                                Sistema de matrícula
+                            </h3>
+
+                            <p class="text-secondary">
+                                Consulta los períodos académicos disponibles
+                                en nuestro sistema.
+                            </p>
+
+                            <hr>
+
+                            <div class="lista-servicios">
+
+                                <p>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    Consulta de oferta académica
+                                </p>
+
+                                <p>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    Matrícula y retiro de asignaturas
+                                </p>
+
+                                <p>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    Consulta de historial académico
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVICIOS -->
+        <section class="seccion-servicios" id="servicios">
+
+            <div class="container">
+
+                <div class="text-center mb-5">
+
+                    <span class="etiqueta-principal">
+                        NUESTROS SERVICIOS
+                    </span>
+
+                    <h2 class="mt-2">
+                        Todo lo que necesitas en un solo lugar
+                    </h2>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+
+                        <div class="tarjeta-servicio">
+
+                            <i class="bi bi-journal-bookmark icono-servicio"></i>
+
+                            <h5>Oferta académica</h5>
+
+                            <p>
+                                Consulta las asignaturas y secciones disponibles.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <div class="tarjeta-servicio">
+
+                            <i class="bi bi-pencil-square icono-servicio"></i>
+
+                            <h5>Gestión de matrícula</h5>
+
+                            <p>
+                                Administra tu matrícula y consulta tus asignaturas.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <div class="tarjeta-servicio">
+
+                            <i class="bi bi-mortarboard icono-servicio"></i>
+
+                            <h5>Historial académico</h5>
+
+                            <p>
+                                Consulta tu información y trayectoria académica.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer" id="ayuda">
+
+        <div class="container text-center">
+
+            <p class="mb-1">
+                Sistema Integral de Matrícula Universitaria
+            </p>
+
+            <small>
+                Universidad Nacional Autónoma de Honduras
+            </small>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript propio -->
+    <script src="js/app.js"></script>
 
 </body>
 

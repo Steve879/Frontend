@@ -1,0 +1,167 @@
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7f5;
+    color: #333;
+    margin: 0;
+}
+
+
+
+.barra-navegacion {
+    background-color: #006b3f;
+    padding: 15px 0;
+}
+
+.barra-navegacion .navbar-brand {
+    font-size: 20px;
+    letter-spacing: 0.3px;
+}
+
+.barra-navegacion .nav-link {
+    color: #ffffff;
+    margin-left: 12px;
+    transition: color 0.3s;
+}
+
+.barra-navegacion .nav-link:hover,
+.barra-navegacion .nav-link.active {
+    color: #c5e8d4;
+}
+
+
+
+.btn-cerrar-sesion {
+    background-color: #ffffff;
+    color: #006b3f;
+    border: none;
+    padding: 9px 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn-cerrar-sesion:hover {
+    background-color: #e5f2eb;
+    color: #004d2c;
+}
+
+
+
+.bienvenida {
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    border-left: 6px solid #006b3f;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.bienvenida h2 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.bienvenida p {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
+
+.titulo-seccion {
+    color: #006b3f;
+    font-weight: bold;
+}
+
+
+.tarjeta-opcion {
+    border: none;
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta-opcion:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.12);
+}
+
+.tarjeta-opcion .card-body {
+    padding: 28px;
+}
+
+.icono-tarjeta {
+    width: 55px;
+    height: 55px;
+    background-color: #e5f2eb;
+    color: #006b3f;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.tarjeta-opcion .card-title {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.tarjeta-opcion .card-text {
+    color: #666;
+    line-height: 1.6;
+    min-height: 75px;
+}
+
+
+
+.btn-acceso {
+    background-color: #006b3f;
+    color: #ffffff;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 6px;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.btn-acceso:hover {
+    background-color: #004d2c;
+    color: #ffffff;
+}
+
+
+
+@media (max-width: 991px) {
+
+    .barra-navegacion .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+    .btn-cerrar-sesion {
+        margin-top: 10px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .bienvenida {
+        padding: 25px 20px;
+    }
+
+    .bienvenida h2 {
+        font-size: 22px;
+    }
+
+    .tarjeta-opcion .card-body {
+        padding: 22px;
+    }
+
+}
