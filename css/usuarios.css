@@ -1,0 +1,122 @@
+
+.encabezado-usuarios {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.encabezado-usuarios h2 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.encabezado-usuarios p {
+    color: #666;
+    margin-bottom: 0;
+}
+
+
+.btn-registrar-usuario {
+    background-color: #006b3f;
+    color: #ffffff;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.btn-registrar-usuario:hover {
+    background-color: #004d2c;
+    color: #ffffff;
+}
+
+
+.tarjeta-estadistica {
+    border: none;
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    height: 100%;
+}
+
+.tarjeta-estadistica .card-body {
+    padding: 25px;
+}
+
+.icono-estadistica {
+    width: 48px;
+    height: 48px;
+    background-color: #e5f2eb;
+    color: #006b3f;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.tarjeta-estadistica h6 {
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.tarjeta-estadistica h3 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.contenedor-tabla-usuarios {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.encabezado-tabla h4 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.encabezado-tabla p {
+    color: #666;
+    margin-bottom: 22px;
+}
+
+
+.tabla-usuarios {
+    margin-bottom: 0;
+}
+
+.tabla-usuarios thead th {
+    background-color: #e5f2eb;
+    color: #006b3f;
+    white-space: nowrap;
+    padding: 14px;
+}
+
+.tabla-usuarios tbody td {
+    padding: 14px;
+}
+
+@media (max-width: 768px) {
+
+    .encabezado-usuarios {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .btn-registrar-usuario {
+        width: 100%;
+    }
+
+    .contenedor-tabla-usuarios {
+        padding: 18px;
+    }
+
+}

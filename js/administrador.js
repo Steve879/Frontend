@@ -18,8 +18,11 @@ if (!usuario) {
     } else {
 
 
-        document.getElementById("nombreAdministrador").textContent =
-            usuario.nombre_completo;
+   const nombreAdministrador = document.getElementById("nombreAdministrador");
+
+if (nombreAdministrador) {
+    nombreAdministrador.textContent = usuario.nombre_completo;
+}
 
     }
 

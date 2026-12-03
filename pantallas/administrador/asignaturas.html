@@ -1,0 +1,506 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gestión de Asignaturas</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../../css/administrador.css">
+    <link rel="stylesheet" href="../../css/asignaturas.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark barra-navegacion">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="inicio.html">
+                Sistema de Matrícula UNAH
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuNavegacion">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuNavegacion">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="inicio.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="usuarios.html">Usuarios</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="carreras.html">Carreras</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="departamentos.html">Departamentos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="asignaturas.html">Asignaturas</a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3">
+                        <button class="btn btn-cerrar-sesion" id="btnCerrarSesion">
+                            <i class="bi bi-box-arrow-right"></i>
+                            Cerrar sesión
+                        </button>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <main class="container py-5">
+
+        <!-- Encabezado -->
+        <section class="encabezado-asignaturas mb-4">
+
+            <div>
+                <h2>Gestión de asignaturas</h2>
+
+                <p>
+                    Administra las asignaturas académicas disponibles en el sistema.
+                </p>
+            </div>
+
+            <button class="btn btn-registrar-asignatura" id="btnNuevaAsignatura">
+                <i class="bi bi-plus-circle"></i>
+                Registrar asignatura
+            </button>
+
+        </section>
+
+
+        <!-- Estadísticas -->
+        <section class="row g-4 mb-4">
+
+            <div class="col-md-4">
+
+                <div class="card tarjeta-estadistica">
+                    <div class="card-body">
+
+                        <div class="icono-estadistica">
+                            <i class="bi bi-journal-bookmark"></i>
+                        </div>
+
+                        <h6>Total de asignaturas</h6>
+                        <h3 id="totalAsignaturas">0</h3>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="card tarjeta-estadistica">
+                    <div class="card-body">
+
+                        <div class="icono-estadistica">
+                            <i class="bi bi-check-circle"></i>
+                        </div>
+
+                        <h6>Asignaturas activas</h6>
+                        <h3 id="asignaturasActivas">0</h3>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="card tarjeta-estadistica">
+                    <div class="card-body">
+
+                        <div class="icono-estadistica">
+                            <i class="bi bi-x-circle"></i>
+                        </div>
+
+                        <h6>Asignaturas inactivas</h6>
+                        <h3 id="asignaturasInactivas">0</h3>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Tabla de asignaturas -->
+        <section class="contenedor-tabla-asignaturas">
+
+            <div class="encabezado-tabla">
+
+                <h4>Asignaturas registradas</h4>
+
+                <p>
+                    Consulta y administra las asignaturas del sistema universitario.
+                </p>
+
+            </div>
+
+
+            <!-- Búsqueda y filtros -->
+            <div class="row g-3 mb-4">
+
+                <div class="col-md-6">
+
+                    <div class="input-group">
+
+                        <span class="input-group-text">
+                            <i class="bi bi-search"></i>
+                        </span>
+
+                        <input type="text"
+                            class="form-control"
+                            id="buscarAsignatura"
+                            placeholder="Buscar por código o nombre">
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-3">
+
+                    <select class="form-select" id="filtroTipoAsignatura">
+
+                        <option value="">Todos los tipos</option>
+                        <option value="carrera">Carrera</option>
+                        <option value="general">General</option>
+                        <option value="extracurricular">Extracurricular</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="col-md-3">
+
+                    <select class="form-select" id="filtroEstadoAsignatura">
+
+                        <option value="">Todos los estados</option>
+                        <option value="activa">Activas</option>
+                        <option value="inactiva">Inactivas</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- Tabla -->
+            <div class="table-responsive">
+
+                <table class="table tabla-asignaturas align-middle">
+
+                    <thead>
+
+                        <tr>
+                            <th>ID</th>
+                            <th>Código</th>
+                            <th>Nombre</th>
+                            <th>Créditos</th>
+                            <th>Departamento</th>
+                            <th>Tipo</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="tablaAsignaturas">
+
+                        <tr>
+                            <td colspan="8" class="text-center">
+                                Las asignaturas aparecerán aquí.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Modal para registrar y editar -->
+        <div class="modal fade" id="modalAsignatura" tabindex="-1" aria-hidden="true">
+
+            <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+
+                <div class="modal-content">
+
+                    <div class="modal-header">
+
+                        <h5 class="modal-title" id="tituloModalAsignatura">
+                            Registrar asignatura
+                        </h5>
+
+                        <button type="button" class="btn-close"
+                            data-bs-dismiss="modal" aria-label="Cerrar">
+                        </button>
+
+                    </div>
+
+
+                    <form id="formularioAsignatura">
+
+                        <div class="modal-body">
+
+                            <div class="alert alert-danger d-none"
+                                id="mensajeErrorAsignatura">
+                            </div>
+
+
+                            <!-- Información general -->
+                            <h6 class="titulo-formulario">
+                                Información de la asignatura
+                            </h6>
+
+                            <div class="row g-3">
+
+                                <div class="col-md-6">
+
+                                    <label for="idAsignatura" class="form-label">
+                                        Identificador
+                                    </label>
+
+                                    <input type="text" class="form-control"
+                                        id="idAsignatura"
+                                        placeholder="Ej. ASI-001"
+                                        required>
+
+                                </div>
+
+
+                                <div class="col-md-6">
+
+                                    <label for="codigoAsignatura" class="form-label">
+                                        Código
+                                    </label>
+
+                                    <input type="text" class="form-control"
+                                        id="codigoAsignatura"
+                                        placeholder="Ej. IS-101"
+                                        required>
+
+                                </div>
+
+
+                                <div class="col-md-8">
+
+                                    <label for="nombreAsignatura" class="form-label">
+                                        Nombre de la asignatura
+                                    </label>
+
+                                    <input type="text" class="form-control"
+                                        id="nombreAsignatura"
+                                        required>
+
+                                </div>
+
+
+                                <div class="col-md-4">
+
+                                    <label for="creditosAsignatura" class="form-label">
+                                        Créditos
+                                    </label>
+
+                                    <input type="number" class="form-control"
+                                        id="creditosAsignatura"
+                                        min="1"
+                                        required>
+
+                                </div>
+
+
+                                <div class="col-md-12">
+
+                                    <label for="descripcionAsignatura" class="form-label">
+                                        Descripción
+                                    </label>
+
+                                    <textarea class="form-control"
+                                        id="descripcionAsignatura"
+                                        rows="3">
+                                    </textarea>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- Clasificación -->
+                            <h6 class="titulo-formulario mt-4">
+                                Clasificación académica
+                            </h6>
+
+                            <div class="row g-3">
+
+                                <div class="col-md-6">
+
+                                    <label for="departamentoAsignatura" class="form-label">
+                                        Departamento
+                                    </label>
+
+                                    <select class="form-select"
+                                        id="departamentoAsignatura"
+                                        required>
+
+                                        <option value="">
+                                            Seleccionar departamento
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+
+                                <div class="col-md-6">
+
+                                    <label for="tipoAsignatura" class="form-label">
+                                        Tipo de asignatura
+                                    </label>
+
+                                    <select class="form-select"
+                                        id="tipoAsignatura"
+                                        required>
+
+                                        <option value="">
+                                            Seleccionar tipo
+                                        </option>
+
+                                        <option value="carrera">Carrera</option>
+                                        <option value="general">General</option>
+                                        <option value="extracurricular">Extracurricular</option>
+
+                                    </select>
+
+                                </div>
+
+
+                                <div class="col-md-12">
+
+                                    <label for="carrerasAsignatura" class="form-label">
+                                        Carreras relacionadas
+                                    </label>
+
+                                    <select class="form-select"
+                                        id="carrerasAsignatura"
+                                        multiple
+                                        size="4">
+                                    </select>
+
+                                    <small class="text-muted">
+                                        Puedes seleccionar varias carreras utilizando Ctrl.
+                                    </small>
+
+                                </div>
+
+
+                                <div class="col-md-12">
+
+                                    <label for="prerequisitosAsignatura" class="form-label">
+                                        Asignaturas prerrequisito
+                                    </label>
+
+                                    <select class="form-select"
+                                        id="prerequisitosAsignatura"
+                                        multiple
+                                        size="4">
+                                    </select>
+
+                                    <small class="text-muted">
+                                        Selecciona las asignaturas que deben aprobarse previamente.
+                                    </small>
+
+                                </div>
+
+
+                                <div class="col-md-6">
+
+                                    <label for="estadoAsignatura" class="form-label">
+                                        Estado
+                                    </label>
+
+                                    <select class="form-select"
+                                        id="estadoAsignatura"
+                                        required>
+
+                                        <option value="activa">Activa</option>
+                                        <option value="inactiva">Inactiva</option>
+
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="modal-footer">
+
+                            <button type="button" class="btn btn-secondary"
+                                data-bs-dismiss="modal">
+                                Cancelar
+                            </button>
+
+                            <button type="submit" class="btn btn-registrar-asignatura">
+                                <i class="bi bi-floppy"></i>
+                                Guardar asignatura
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../../js/api.js"></script>
+    <script src="../../js/app.js"></script>
+    <script src="../../js/administrador.js"></script>
+    <script src="../../js/asignaturas.js"></script>
+
+</body>
+
+</html>

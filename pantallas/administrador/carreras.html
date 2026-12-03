@@ -1,0 +1,376 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gestión de Carreras</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../../css/administrador.css">
+    <link rel="stylesheet" href="../../css/carreras.css">
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark barra-navegacion">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="inicio.html">
+                Sistema de Matrícula UNAH
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuNavegacion">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuNavegacion">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="inicio.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="usuarios.html">Usuarios</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="carreras.html">Carreras</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="asignaturas.html">Asignaturas</a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="departamentos.html">Departamentos</a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3">
+                        <button class="btn btn-cerrar-sesion" id="btnCerrarSesion">
+                            <i class="bi bi-box-arrow-right"></i>
+                            Cerrar sesión
+                        </button>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <main class="container py-5">
+
+        <!-- Encabezado -->
+        <section class="encabezado-carreras mb-4">
+
+            <div>
+                <h2>Gestión de carreras</h2>
+
+                <p>
+                    Administra las carreras disponibles en el sistema universitario.
+                </p>
+            </div>
+
+            <button class="btn btn-registrar-carrera" id="btnNuevaCarrera">
+                <i class="bi bi-plus-circle"></i>
+                Registrar carrera
+            </button>
+
+        </section>
+
+
+        <!-- Estadísticas -->
+        <section class="row g-4 mb-4">
+
+            <div class="col-md-4">
+
+                <div class="card tarjeta-estadistica">
+                    <div class="card-body">
+
+                        <div class="icono-estadistica">
+                            <i class="bi bi-mortarboard"></i>
+                        </div>
+
+                        <h6>Total de carreras</h6>
+                        <h3 id="totalCarreras">0</h3>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="card tarjeta-estadistica">
+                    <div class="card-body">
+
+                        <div class="icono-estadistica">
+                            <i class="bi bi-check-circle"></i>
+                        </div>
+
+                        <h6>Carreras activas</h6>
+                        <h3 id="carrerasActivas">0</h3>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="card tarjeta-estadistica">
+                    <div class="card-body">
+
+                        <div class="icono-estadistica">
+                            <i class="bi bi-x-circle"></i>
+                        </div>
+
+                        <h6>Carreras inactivas</h6>
+                        <h3 id="carrerasInactivas">0</h3>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Tabla de carreras -->
+        <section class="contenedor-tabla-carreras">
+
+            <div class="encabezado-tabla">
+
+                <h4>Carreras registradas</h4>
+
+                <p>Consulta y administra las carreras universitarias.</p>
+
+            </div>
+
+
+            <!-- Búsqueda y filtros -->
+            <div class="row g-3 mb-4">
+
+                <div class="col-md-6">
+
+                    <div class="input-group">
+
+                        <span class="input-group-text">
+                            <i class="bi bi-search"></i>
+                        </span>
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="buscarCarrera"
+                            placeholder="Buscar por código o nombre">
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <select class="form-select" id="filtroEstadoCarrera">
+
+                        <option value="">Todos los estados</option>
+                        <option value="activa">Activas</option>
+                        <option value="inactiva">Inactivas</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- Tabla -->
+            <div class="table-responsive">
+
+                <table class="table tabla-carreras align-middle">
+
+                    <thead>
+
+                        <tr>
+                            <th>ID</th>
+                            <th>Código</th>
+                            <th>Nombre</th>
+                            <th>Descripción</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="tablaCarreras">
+
+                        <tr>
+                            <td colspan="6" class="text-center">
+                                Las carreras aparecerán aquí.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Modal para registrar y editar carreras -->
+        <div class="modal fade" id="modalCarrera" tabindex="-1" aria-hidden="true">
+
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+
+                <div class="modal-content">
+
+                    <div class="modal-header">
+
+                        <h5 class="modal-title" id="tituloModalCarrera">
+                            Registrar carrera
+                        </h5>
+
+                        <button type="button" class="btn-close"
+                            data-bs-dismiss="modal" aria-label="Cerrar">
+                        </button>
+
+                    </div>
+
+
+                    <form id="formularioCarrera">
+
+                        <div class="modal-body">
+
+                            <div class="alert alert-danger d-none"
+                                id="mensajeErrorCarrera">
+                            </div>
+
+                            <h6 class="titulo-formulario">Información de la carrera</h6>
+
+                            <div class="row g-3">
+
+                                <div class="col-md-6">
+
+                                    <label for="idCarrera" class="form-label">
+                                        Identificador
+                                    </label>
+
+                                    <input type="text" class="form-control"
+                                        id="idCarrera" placeholder="Ej. CAR-001" required>
+
+                                </div>
+
+
+                                <div class="col-md-6">
+
+                                    <label for="codigoCarrera" class="form-label">
+                                        Código
+                                    </label>
+
+                                    <input type="text" class="form-control"
+                                        id="codigoCarrera" placeholder="Ej. IS-001" required>
+
+                                </div>
+
+
+                                <div class="col-md-12">
+
+                                    <label for="nombreCarrera" class="form-label">
+                                        Nombre de la carrera
+                                    </label>
+
+                                    <input type="text" class="form-control"
+                                        id="nombreCarrera" required>
+
+                                </div>
+
+
+                                <div class="col-md-12">
+
+                                    <label for="descripcionCarrera" class="form-label">
+                                        Descripción
+                                    </label>
+
+                                    <textarea class="form-control"
+                                        id="descripcionCarrera"
+                                        rows="3"
+                                        placeholder="Descripción de la carrera"></textarea>
+
+                                </div>
+
+
+                                <div class="col-md-6">
+
+                                    <label for="estadoCarrera" class="form-label">
+                                        Estado
+                                    </label>
+
+                                    <select class="form-select" id="estadoCarrera" required>
+
+                                        <option value="activa">Activa</option>
+                                        <option value="inactiva">Inactiva</option>
+
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="modal-footer">
+
+                            <button type="button" class="btn btn-secondary"
+                                data-bs-dismiss="modal">
+                                Cancelar
+                            </button>
+
+                            <button type="submit" class="btn btn-registrar-carrera">
+                                <i class="bi bi-floppy"></i>
+                                Guardar carrera
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../../js/api.js"></script>
+    <script src="../../js/app.js"></script>
+    <script src="../../js/administrador.js"></script>
+    <script src="../../js/carreras.js"></script>
+
+</body>
+
+</html>

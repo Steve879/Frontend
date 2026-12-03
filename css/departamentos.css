@@ -1,0 +1,228 @@
+.encabezado-departamentos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.encabezado-departamentos h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #292929;
+    margin-bottom: 10px;
+}
+
+.encabezado-departamentos p {
+    color: #666;
+    margin-bottom: 0;
+}
+
+
+.btn-registrar-departamento {
+    background-color: #087443;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-registrar-departamento:hover {
+    background-color: #055c34;
+    color: white;
+}
+
+
+
+.tarjeta-estadistica:hover {
+    transform: translateY(-3px);
+}
+
+.tarjeta-estadistica .card-body {
+    padding: 24px;
+}
+
+.tarjeta-estadistica h6 {
+    color: #666;
+    font-size: 0.95rem;
+    margin-top: 12px;
+}
+
+.tarjeta-estadistica h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #087443;
+    margin-bottom: 0;
+}
+
+
+
+
+.contenedor-tabla-departamentos {
+    background-color: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+
+.encabezado-tabla h4 {
+    font-size: 1.35rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.encabezado-tabla p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+
+#buscarDepartamento,
+#filtroEstadoDepartamento {
+    min-height: 44px;
+}
+
+#buscarDepartamento:focus,
+#filtroEstadoDepartamento:focus,
+#formularioDepartamento .form-control:focus,
+#formularioDepartamento .form-select:focus {
+    border-color: #087443;
+    box-shadow: 0 0 0 0.2rem rgba(8, 116, 67, 0.12);
+}
+
+
+.tabla-departamentos {
+    margin-bottom: 0;
+}
+
+.tabla-departamentos thead th {
+    background-color: #f2f7f4;
+    color: #245c40;
+    font-weight: 600;
+    padding: 15px;
+    white-space: nowrap;
+}
+
+.tabla-departamentos tbody td {
+    padding: 15px;
+    vertical-align: middle;
+}
+
+.tabla-departamentos tbody tr:hover {
+    background-color: #f8fbf9;
+}
+
+
+
+
+.btn-accion-departamento {
+    border: none;
+    border-radius: 6px;
+    padding: 7px 10px;
+    margin-right: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-editar-departamento {
+    background-color: #e5efff;
+    color: #2459a6;
+}
+
+.btn-editar-departamento:hover {
+    background-color: #cbdfff;
+}
+
+.btn-eliminar-departamento {
+    background-color: #fde8e7;
+    color: #b42318;
+}
+
+.btn-eliminar-departamento:hover {
+    background-color: #fbd0cd;
+}
+
+.btn-eliminar-departamento:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+.titulo-formulario {
+    color: #087443;
+    font-weight: 600;
+    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 12px;
+    margin-bottom: 18px;
+}
+
+#modalDepartamento .modal-content {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+#modalDepartamento .modal-header {
+    background-color: #087443;
+    color: white;
+}
+
+#modalDepartamento .modal-header .btn-close {
+    filter: brightness(0) invert(1);
+}
+
+#formularioDepartamento .form-label {
+    font-weight: 600;
+    color: #34483c;
+}
+
+#formularioDepartamento .form-control,
+#formularioDepartamento .form-select {
+    padding: 10px 12px;
+    border-radius: 7px;
+}
+
+
+
+@media (max-width: 768px) {
+
+    .encabezado-departamentos {
+        align-items: flex-start;
+    }
+
+    .btn-registrar-departamento {
+        width: 100%;
+    }
+
+    .contenedor-tabla-departamentos {
+        padding: 15px;
+    }
+
+}
+
+
+
+.acciones-departamento {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    white-space: nowrap;
+    min-width: 90px;
+}
+
+.acciones-departamento button {
+    flex: 0 0 39px;
+    width: 39px;
+    height: 39px;
+    margin: 0;
+}
+
+.tabla-departamentos tbody td:last-child {
+    min-width: 110px;
+    white-space: nowrap;
+}

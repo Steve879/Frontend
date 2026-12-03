@@ -1,0 +1,150 @@
+
+.encabezado-carreras {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.encabezado-tabla h4 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+.encabezado-carreras h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #292929;
+    margin-bottom: 10px;
+}
+
+.encabezado-carreras p {
+    color: #666;
+    margin-bottom: 0;
+}
+
+/* Botón registrar */
+.btn-registrar-carrera {
+    background-color: #087443;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-registrar-carrera:hover {
+    background-color: #055c34;
+    color: white;
+}
+
+/* Tarjetas de estadísticas */
+.tarjeta-estadistica {
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+    transition: transform 0.2s;
+}
+
+.tarjeta-estadistica:hover {
+    transform: translateY(-3px);
+}
+
+.tarjeta-estadistica .card-body {
+    padding: 24px;
+}
+
+.tarjeta-estadistica h6 {
+    color: #666;
+    font-size: 0.95rem;
+    margin-top: 12px;
+}
+
+.tarjeta-estadistica h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #087443;
+    margin-bottom: 0;
+}
+
+.icono-estadistica {
+    width: 42px;
+    height: 42px;
+    background-color: #e5f3eb;
+    color: #087443;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+}
+
+/* Contenedor de la tabla */
+.contenedor-tabla-carreras {
+    background-color: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+
+.encabezado-tabla h4 {
+    font-size: 1.35rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.encabezado-tabla p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* Tabla */
+.tabla-carreras {
+    margin-bottom: 0;
+}
+
+.tabla-carreras thead th {
+    background-color: #f2f7f4;
+    color: #245c40;
+    font-weight: 600;
+    padding: 15px;
+    white-space: nowrap;
+}
+
+.tabla-carreras tbody td {
+    padding: 15px;
+    vertical-align: middle;
+}
+
+.tabla-carreras tbody tr:hover {
+    background-color: #f8fbf9;
+}
+
+
+.titulo-formulario {
+    color: #087443;
+    font-weight: 600;
+    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 12px;
+    margin-bottom: 18px;
+}
+
+
+@media (max-width: 768px) {
+
+    .encabezado-carreras {
+        align-items: flex-start;
+    }
+
+    .btn-registrar-carrera {
+        width: 100%;
+    }
+
+    .contenedor-tabla-carreras {
+        padding: 15px;
+    }
+
+}
