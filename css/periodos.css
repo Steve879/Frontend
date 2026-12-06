@@ -1,0 +1,189 @@
+.encabezado-periodos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.encabezado-periodos h2 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.encabezado-periodos p {
+    color: #666;
+    margin-bottom: 0;
+}
+
+
+.btn-registrar-periodo {
+    background-color: #006b3f;
+    color: #fff;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    white-space: nowrap;
+    transition: .3s;
+}
+
+.btn-registrar-periodo:hover {
+    background-color: #004d2c;
+    color: #fff;
+}
+
+.tarjeta-estadistica {
+    border: none;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, .06);
+    height: 100%;
+}
+
+.tarjeta-estadistica .card-body {
+    padding: 25px;
+}
+
+.icono-estadistica {
+    width: 48px;
+    height: 48px;
+    background: #e5f2eb;
+    color: #006b3f;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.tarjeta-estadistica h6 {
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.tarjeta-estadistica h3 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.contenedor-tabla-periodos {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, .06);
+}
+
+
+.encabezado-tabla h4 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.encabezado-tabla p {
+    color: #666;
+    margin-bottom: 22px;
+}
+
+.tabla-periodos {
+    margin-bottom: 0;
+}
+
+.tabla-periodos thead th {
+    background: #e5f2eb;
+    color: #006b3f;
+    white-space: nowrap;
+    padding: 14px;
+}
+
+.tabla-periodos tbody td {
+    padding: 14px;
+    vertical-align: middle;
+}
+
+.estado-periodo {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.estado-activo {
+    background-color: #198754;
+}
+
+.estado-inactivo {
+    background-color: #6c757d;
+}
+
+.tabla-periodos .btn {
+    margin-right: 4px;
+}
+
+#modalPeriodo .modal-content {
+    border: none;
+    border-radius: 12px;
+}
+
+#modalPeriodo .modal-header {
+    border-bottom: 1px solid #e5e5e5;
+    padding: 20px 25px;
+}
+
+#modalPeriodo .modal-body {
+    padding: 25px;
+}
+
+.titulo-formulario {
+    color: #006b3f;
+    font-weight: bold;
+}
+
+#formularioPeriodo .form-label {
+    font-weight: 600;
+    color: #444;
+}
+
+#formularioPeriodo .form-control,
+#formularioPeriodo .form-select {
+    padding: 10px 12px;
+    border-radius: 6px;
+}
+
+#formularioPeriodo .form-control:focus,
+#formularioPeriodo .form-select:focus {
+    border-color: #006b3f;
+    box-shadow: 0 0 0 .2rem rgba(0, 107, 63, .15);
+}
+
+.btn-guardar-periodo {
+    background-color: #006b3f;
+    color: #fff;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 6px;
+}
+
+.btn-guardar-periodo:hover {
+    background-color: #004d2c;
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .encabezado-periodos {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .btn-registrar-periodo {
+        width: 100%;
+    }
+
+    .contenedor-tabla-periodos {
+        padding: 18px;
+    }
+}

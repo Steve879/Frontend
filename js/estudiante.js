@@ -1,15 +1,13 @@
 
 const usuario = obtenerSesion();
 
-
-
 if (!usuario) {
 
     window.location.href = "../login.html";
 
 } else {
 
-    // Comprobar que el usuario sea estudiante
+  
     if (usuario.rol !== "estudiante") {
 
         const rutas = {
@@ -21,20 +19,26 @@ if (!usuario) {
 
     } else {
 
-       
-        document.getElementById("nombreEstudiante").textContent =
-            usuario.nombre_completo;
+        // Mostrar el nombre solamente si existe el elemento
+        const nombreEstudiante = document.getElementById("nombreEstudiante");
+
+        if (nombreEstudiante) {
+            nombreEstudiante.textContent = usuario.nombre_completo;
+        }
 
     }
-
 }
 
 const botonCerrarSesion = document.getElementById("btnCerrarSesion");
 
-botonCerrarSesion.addEventListener("click", function () {
+if (botonCerrarSesion) {
 
-    cerrarSesion();
+    botonCerrarSesion.addEventListener("click", function () {
 
-    window.location.href = "../login.html";
+        cerrarSesion();
 
-});
+        window.location.href = "../login.html";
+
+    });
+
+}

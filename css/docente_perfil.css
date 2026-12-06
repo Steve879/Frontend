@@ -1,0 +1,131 @@
+
+.encabezado-perfil-docente h2 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.encabezado-perfil-docente p {
+    color: #666;
+    margin-bottom: 0;
+}
+
+.tarjeta-perfil-docente {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    border-left: 6px solid #006b3f;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.cabecera-perfil-docente {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.avatar-perfil-docente {
+    width: 85px;
+    height: 85px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #e5f2eb;
+    color: #006b3f;
+    font-size: 42px;
+}
+
+.cabecera-perfil-docente h4 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.cabecera-perfil-docente p {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.estado-perfil-docente {
+    background-color: #d9f2e3;
+    color: #087443;
+    font-size: 12px;
+    padding: 7px 12px;
+    text-transform: capitalize;
+}
+
+.tarjeta-informacion-perfil {
+    background-color: #ffffff;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.encabezado-informacion-perfil {
+    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+}
+
+.encabezado-informacion-perfil h5 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.encabezado-informacion-perfil i {
+    margin-right: 7px;
+}
+
+.campo-perfil-docente label {
+    display: block;
+    color: #777;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.campo-perfil-docente div {
+    min-height: 45px;
+    display: flex;
+    align-items: center;
+    background-color: #f4f7f5;
+    color: #333;
+    padding: 11px 14px;
+    border-radius: 7px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 576px) {
+    .tarjeta-perfil-docente,
+    .tarjeta-informacion-perfil {
+        padding: 20px;
+    }
+
+    .cabecera-perfil-docente {
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .avatar-perfil-docente {
+        width: 65px;
+        height: 65px;
+        font-size: 32px;
+    }
+
+    .cabecera-perfil-docente h4 {
+        font-size: 18px;
+    }
+}
+
+.estado-perfil-activo {
+    background-color: #d9f2e3;
+    color: #087443;
+}
+
+.estado-perfil-inactivo {
+    background-color: #f8dddd;
+    color: #a52a2a;
+}

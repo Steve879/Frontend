@@ -1,0 +1,608 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gestión de Secciones</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../../css/administrador.css">
+    <link rel="stylesheet" href="../../css/secciones.css">
+</head>
+
+<body>
+
+   
+    <nav class="navbar navbar-expand-lg navbar-dark barra-navegacion">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="inicio.html">
+                Sistema de Matrícula UNAH
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuNavegacion">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuNavegacion">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="inicio.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="usuarios.html">Usuarios</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="carreras.html">Carreras</a>
+                    </li>
+
+                     <li class="nav-item">
+                        <a class="nav-link" href="asignaturas.html">Asignaturas</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="departamentos.html">Departamentos</a>
+                    </li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="secciones.html">Secciones</a>
+                    </li>
+
+                     <li class="nav-item">
+                        <a class="nav-link active" href="matriculas.html">Matrículas</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="periodos.html">Períodos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="movimientos_matricula.html">Movimientos</a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3">
+                        <button class="btn btn-cerrar-sesion" id="btnCerrarSesion">
+                            <i class="bi bi-box-arrow-right"></i>
+                            Cerrar sesión
+                        </button>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <main class="container py-5">
+
+        <!-- Encabezado -->
+        <section class="encabezado-secciones mb-4">
+
+            <div>
+                <h2>Gestión de secciones</h2>
+
+                <p>
+                    Administra las secciones académicas, docentes, horarios y cupos.
+                </p>
+            </div>
+
+            <button class="btn btn-registrar-seccion" id="btnNuevaSeccion">
+                <i class="bi bi-plus-circle"></i>
+                Registrar sección
+            </button>
+
+        </section>
+
+
+        <!-- Estadísticas -->
+        <section class="row g-4 mb-4">
+
+            <div class="col-md-4">
+
+                <div class="card tarjeta-estadistica">
+                    <div class="card-body">
+
+                        <div class="icono-estadistica">
+                            <i class="bi bi-collection"></i>
+                        </div>
+
+                        <h6>Total de secciones</h6>
+                        <h3 id="totalSecciones">0</h3>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="card tarjeta-estadistica">
+                    <div class="card-body">
+
+                        <div class="icono-estadistica">
+                            <i class="bi bi-check-circle"></i>
+                        </div>
+
+                        <h6>Secciones activas</h6>
+                        <h3 id="seccionesActivas">0</h3>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="card tarjeta-estadistica">
+                    <div class="card-body">
+
+                        <div class="icono-estadistica">
+                            <i class="bi bi-x-circle"></i>
+                        </div>
+
+                        <h6>Secciones inactivas</h6>
+                        <h3 id="seccionesInactivas">0</h3>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Tabla de secciones -->
+        <section class="contenedor-tabla-secciones">
+
+            <div class="encabezado-tabla">
+
+                <h4>Secciones registradas</h4>
+
+                <p>
+                    Consulta y administra las secciones disponibles en cada período académico.
+                </p>
+
+            </div>
+
+
+            <!-- Búsqueda y filtros -->
+            <div class="row g-3 mb-4">
+
+                <div class="col-md-4">
+
+                    <div class="input-group">
+
+                        <span class="input-group-text">
+                            <i class="bi bi-search"></i>
+                        </span>
+
+                        <input type="text"
+                            class="form-control"
+                            id="buscarSeccion"
+                            placeholder="Buscar por código de sección">
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-3">
+
+                    <select class="form-select" id="filtroAsignaturaSeccion">
+
+                        <option value="">Todas las asignaturas</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="col-md-3">
+
+                    <select class="form-select" id="filtroPeriodoSeccion">
+
+                        <option value="">Todos los períodos</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="col-md-2">
+
+                    <select class="form-select" id="filtroEstadoSeccion">
+
+                        <option value="">Todos los estados</option>
+                        <option value="activa">Activas</option>
+                        <option value="inactiva">Inactivas</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- Tabla -->
+            <div class="table-responsive">
+
+                <table class="table tabla-secciones align-middle">
+
+                    <thead>
+
+                        <tr>
+                            <th>ID</th>
+                            <th>Código</th>
+                            <th>Asignatura</th>
+                            <th>Período</th>
+                            <th>Docente</th>
+                            <th>Aula</th>
+                            <th>Horario</th>
+                            <th>Cupos</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="tablaSecciones">
+
+                        <tr>
+                            <td colspan="10" class="text-center">
+                                Las secciones aparecerán aquí.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Modal para registrar y editar -->
+        <div class="modal fade" id="modalSeccion" tabindex="-1" aria-hidden="true">
+
+            <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+
+                <div class="modal-content">
+
+                    <div class="modal-header">
+
+                        <h5 class="modal-title" id="tituloModalSeccion">
+                            Registrar sección
+                        </h5>
+
+                        <button type="button" class="btn-close"
+                            data-bs-dismiss="modal" aria-label="Cerrar">
+                        </button>
+
+                    </div>
+
+
+                    <form id="formularioSeccion">
+
+                        <div class="modal-body">
+
+                            <div class="alert alert-danger d-none"
+                                id="mensajeErrorSeccion">
+                            </div>
+
+
+                            <!-- Información general -->
+                            <h6 class="titulo-formulario">
+                                Información de la sección
+                            </h6>
+
+                            <div class="row g-3">
+
+                                <div class="col-md-6">
+
+                                    <label for="idSeccion" class="form-label">
+                                        Identificador
+                                    </label>
+
+                                    <input type="text" class="form-control"
+                                        id="idSeccion"
+                                        placeholder="Ej. SEC-001"
+                                        required>
+
+                                </div>
+
+
+                                <div class="col-md-6">
+
+                                    <label for="codigoSeccion" class="form-label">
+                                        Código de sección
+                                    </label>
+
+                                    <input type="text" class="form-control"
+                                        id="codigoSeccion"
+                                        placeholder="Ej. MAT-101-01"
+                                        maxlength="20"
+                                        required>
+
+                                </div>
+
+
+                                <div class="col-md-6">
+
+                                    <label for="asignaturaSeccion" class="form-label">
+                                        Asignatura
+                                    </label>
+
+                                    <select class="form-select"
+                                        id="asignaturaSeccion"
+                                        required>
+
+                                        <option value="">
+                                            Seleccionar asignatura
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+
+                                <div class="col-md-6">
+
+                                    <label for="periodoSeccion" class="form-label">
+                                        Período académico
+                                    </label>
+
+                                    <select class="form-select"
+                                        id="periodoSeccion"
+                                        required>
+
+                                        <option value="">
+                                            Seleccionar período
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+
+                                <div class="col-md-6">
+
+                                    <label for="docenteSeccion" class="form-label">
+                                        Docente responsable
+                                    </label>
+
+                                    <select class="form-select"
+                                        id="docenteSeccion"
+                                        required>
+
+                                        <option value="">
+                                            Seleccionar docente
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+
+                                <div class="col-md-6">
+
+                                    <label for="aulaSeccion" class="form-label">
+                                        Aula
+                                    </label>
+
+                                    <input type="text" class="form-control"
+                                        id="aulaSeccion"
+                                        placeholder="Ej. Aula 305"
+                                        maxlength="50"
+                                        required>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- Horarios -->
+                            <h6 class="titulo-formulario mt-4">
+                                Horarios de clase
+                            </h6>
+
+                            <p class="text-muted small">
+                                Agrega uno o varios bloques de horario para esta sección.
+                            </p>
+
+                            <div id="contenedorHorarios">
+
+                                <div class="fila-horario row g-3 align-items-end mb-3">
+
+                                    <div class="col-md-4">
+
+                                        <label class="form-label">
+                                            Día
+                                        </label>
+
+                                        <select class="form-select dia-horario" required>
+
+                                            <option value="">Seleccionar día</option>
+                                            <option value="1">Lunes</option>
+                                            <option value="2">Martes</option>
+                                            <option value="3">Miércoles</option>
+                                            <option value="4">Jueves</option>
+                                            <option value="5">Viernes</option>
+                                            <option value="6">Sábado</option>
+                                            <option value="7">Domingo</option>
+
+                                        </select>
+
+                                    </div>
+
+
+                                    <div class="col-md-3">
+
+                                        <label class="form-label">
+                                            Hora de inicio
+                                        </label>
+
+                                        <input type="time"
+                                            class="form-control hora-inicio"
+                                            required>
+
+                                    </div>
+
+
+                                    <div class="col-md-3">
+
+                                        <label class="form-label">
+                                            Hora de finalización
+                                        </label>
+
+                                        <input type="time"
+                                            class="form-control hora-fin"
+                                            required>
+
+                                    </div>
+
+
+                                    <div class="col-md-2">
+
+                                        <button type="button"
+                                            class="btn btn-outline-danger btn-eliminar-horario w-100"
+                                            title="Eliminar horario"
+                                            disabled>
+
+                                            <i class="bi bi-trash"></i>
+
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <button type="button"
+                                class="btn btn-outline-success"
+                                id="btnAgregarHorario">
+
+                                <i class="bi bi-plus-circle"></i>
+                                Agregar horario
+
+                            </button>
+
+
+                            <!-- Cupos y estado -->
+                            <h6 class="titulo-formulario mt-4">
+                                Capacidad de la sección
+                            </h6>
+
+                            <div class="row g-3">
+
+                                <div class="col-md-6">
+
+                                    <label for="cupoMaximoSeccion" class="form-label">
+                                        Cupo máximo
+                                    </label>
+
+                                    <input type="number" class="form-control"
+                                        id="cupoMaximoSeccion"
+                                        min="1"
+                                        step="1"
+                                        required>
+
+                                </div>
+
+
+                                <div class="col-md-6">
+
+                                    <label for="matriculadosSeccion" class="form-label">
+                                        Estudiantes matriculados
+                                    </label>
+
+                                    <input type="number" class="form-control"
+                                        id="matriculadosSeccion"
+                                        value="0"
+                                        disabled>
+
+                                    <small class="text-muted">
+                                        Este valor es administrado por el sistema.
+                                    </small>
+
+                                </div>
+
+
+                                <div class="col-md-6">
+
+                                    <label for="estadoSeccion" class="form-label">
+                                        Estado
+                                    </label>
+
+                                    <select class="form-select"
+                                        id="estadoSeccion"
+                                        required>
+
+                                        <option value="activa">Activa</option>
+                                        <option value="inactiva">Inactiva</option>
+
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="modal-footer">
+
+                            <button type="button" class="btn btn-secondary"
+                                data-bs-dismiss="modal">
+                                Cancelar
+                            </button>
+
+                            <button type="submit" class="btn btn-registrar-seccion">
+                                <i class="bi bi-floppy"></i>
+                                Guardar sección
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../../js/api.js"></script>
+    <script src="../../js/app.js"></script>
+    <script src="../../js/administrador.js"></script>
+    <script src="../../js/secciones.js"></script>
+
+</body>
+
+</html>

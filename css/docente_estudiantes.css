@@ -1,0 +1,143 @@
+
+.encabezado-estudiantes-docente h2 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.encabezado-estudiantes-docente p {
+    color: #666;
+    margin-bottom: 0;
+}
+
+.tarjeta-estadistica-estudiantes {
+    border: none;
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.tarjeta-estadistica-estudiantes .card-body {
+    padding: 24px;
+}
+
+.icono-estadistica-estudiantes {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background-color: #e5f2eb;
+    color: #006b3f;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.tarjeta-estadistica-estudiantes h6 {
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.tarjeta-estadistica-estudiantes h3 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.contenedor-tabla-estudiantes-docente {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.encabezado-tabla-estudiantes {
+    margin-bottom: 22px;
+}
+
+.encabezado-tabla-estudiantes h5 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.encabezado-tabla-estudiantes p {
+    color: #777;
+    margin-bottom: 0;
+}
+
+.contenedor-tabla-estudiantes-docente .form-label {
+    color: #444;
+    font-weight: 600;
+}
+
+.contenedor-tabla-estudiantes-docente .form-control:focus,
+.contenedor-tabla-estudiantes-docente .form-select:focus {
+    border-color: #006b3f;
+    box-shadow: 0 0 0 0.2rem rgba(0, 107, 63, 0.12);
+}
+
+.tabla-estudiantes-docente {
+    margin-bottom: 0;
+}
+
+.tabla-estudiantes-docente thead th {
+    background-color: #e5f2eb;
+    color: #006b3f;
+    font-weight: bold;
+    white-space: nowrap;
+    padding: 14px 12px;
+}
+
+.tabla-estudiantes-docente tbody td {
+    padding: 14px 12px;
+    color: #555;
+}
+
+.btn-detalle-estudiante {
+    background-color: #e5f2eb;
+    color: #006b3f;
+    border: none;
+    border-radius: 6px;
+    padding: 7px 11px;
+}
+
+.btn-detalle-estudiante:hover {
+    background-color: #006b3f;
+    color: #ffffff;
+}
+
+.detalle-estudiante-docente {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.campo-detalle-estudiante {
+    background-color: #f4f7f5;
+    padding: 14px;
+    border-radius: 8px;
+}
+
+.campo-detalle-estudiante small {
+    display: block;
+    color: #777;
+    margin-bottom: 5px;
+}
+
+.campo-detalle-estudiante strong {
+    color: #006b3f;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 576px) {
+    .contenedor-tabla-estudiantes-docente {
+        padding: 18px;
+    }
+
+    .detalle-estudiante-docente {
+        grid-template-columns: 1fr;
+    }
+}
+

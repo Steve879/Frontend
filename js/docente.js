@@ -1,12 +1,9 @@
+
 const usuario = obtenerSesion();
 
-
 if (!usuario) {
-
     window.location.href = "../login.html";
-
 } else {
-
 
     if (usuario.rol !== "docente") {
 
@@ -19,19 +16,19 @@ if (!usuario) {
 
     } else {
 
-        document.getElementById("nombreDocente").textContent =
-            usuario.nombre_completo;
+        const nombreDocente = document.getElementById("nombreDocente");
 
+        if (nombreDocente) {
+            nombreDocente.textContent = usuario.nombre_completo;
+        }
     }
-
 }
 
 const botonCerrarSesion = document.getElementById("btnCerrarSesion");
 
-botonCerrarSesion.addEventListener("click", function () {
-
-    cerrarSesion();
-
-    window.location.href = "../login.html";
-
-});
+if (botonCerrarSesion) {
+    botonCerrarSesion.addEventListener("click", function () {
+        cerrarSesion();
+        window.location.href = "../login.html";
+    });
+}

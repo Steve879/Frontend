@@ -21,10 +21,10 @@ async function solicitarAPI(ruta, opciones = {}) {
     const datos = await respuesta.json();
 
     if (!respuesta.ok) {
-        throw new Error(
-            datos.mensaje || "Ocurrió un error al comunicarse con el servidor."
-        );
-    }
+    throw new Error(
+        datos.mensaje || datos.message || "Ocurrió un error al comunicarse con el servidor."
+    );
+}
 
     return datos;
 }

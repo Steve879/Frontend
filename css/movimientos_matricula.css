@@ -1,0 +1,183 @@
+.encabezado-movimientos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.encabezado-movimientos h2 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.encabezado-movimientos p {
+    color: #666;
+    margin-bottom: 0;
+}
+
+.tarjeta-estadistica {
+    border: none;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, .06);
+    height: 100%;
+}
+
+.tarjeta-estadistica .card-body {
+    padding: 25px;
+}
+
+.icono-estadistica {
+    width: 48px;
+    height: 48px;
+    background: #e5f2eb;
+    color: #006b3f;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.tarjeta-estadistica h6 {
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.tarjeta-estadistica h3 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.contenedor-tabla-movimientos {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, .06);
+}
+
+.encabezado-tabla h4 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.encabezado-tabla p {
+    color: #666;
+    margin-bottom: 22px;
+}
+
+.tabla-movimientos {
+    margin-bottom: 0;
+}
+
+.tabla-movimientos thead th {
+    background: #e5f2eb;
+    color: #006b3f;
+    white-space: nowrap;
+    padding: 14px;
+}
+
+.tabla-movimientos tbody td {
+    padding: 14px;
+    vertical-align: middle;
+}
+
+.estado-movimiento {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.estado-matricular {
+    background: #d1e7dd;
+    color: #0f5132;
+}
+
+.estado-retirar {
+    background: #fff3cd;
+    color: #664d03;
+}
+
+.estado-cancelar {
+    background: #f8d7da;
+    color: #842029;
+}
+
+.tabla-movimientos .btn {
+    margin-right: 4px;
+}
+
+#modalDetalleMovimiento .modal-content {
+    border: none;
+    border-radius: 12px;
+}
+
+#modalDetalleMovimiento .modal-header {
+    border-bottom: 1px solid #e5e5e5;
+    padding: 20px 25px;
+}
+
+#modalDetalleMovimiento .modal-body {
+    padding: 25px;
+}
+
+.titulo-formulario {
+    color: #006b3f;
+    font-weight: bold;
+}
+
+.detalle-movimiento {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.campo-detalle-movimiento {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.campo-detalle-movimiento h6 {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.campo-detalle-movimiento p {
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 0;
+    overflow-wrap: anywhere;
+}
+
+.motivo-movimiento {
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 768px) {
+
+    .encabezado-movimientos {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .contenedor-tabla-movimientos {
+        padding: 18px;
+    }
+
+    .detalle-movimiento {
+        grid-template-columns: 1fr;
+    }
+
+    .motivo-movimiento {
+        grid-column: auto;
+    }
+}

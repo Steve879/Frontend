@@ -1,0 +1,249 @@
+.encabezado-matriculas {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.encabezado-matriculas h2 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.encabezado-matriculas p {
+    color: #666;
+    margin-bottom: 0;
+}
+
+
+.btn-registrar-matricula {
+    background-color: #006b3f;
+    color: #ffffff;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.btn-registrar-matricula:hover {
+    background-color: #004d2c;
+    color: #ffffff;
+}
+
+
+.tarjeta-estadistica {
+    border: none;
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    height: 100%;
+}
+
+.tarjeta-estadistica .card-body {
+    padding: 25px;
+}
+
+.icono-estadistica {
+    width: 48px;
+    height: 48px;
+    background-color: #e5f2eb;
+    color: #006b3f;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.tarjeta-estadistica h6 {
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.tarjeta-estadistica h3 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+
+.contenedor-tabla-matriculas {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.encabezado-tabla h4 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.encabezado-tabla p {
+    color: #666;
+    margin-bottom: 22px;
+}
+
+
+.tabla-matriculas {
+    margin-bottom: 0;
+}
+
+.tabla-matriculas thead th {
+    background-color: #e5f2eb;
+    color: #006b3f;
+    white-space: nowrap;
+    padding: 14px;
+}
+
+.tabla-matriculas tbody td {
+    padding: 14px;
+}
+
+
+.tabla-matriculas .btn {
+    margin-right: 4px;
+}
+
+
+.estado-matricula {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.estado-confirmada {
+    background-color: #198754;
+}
+
+.estado-parcial {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.estado-cancelada {
+    background-color: #6c757d;
+}
+
+.estado-retirada {
+    background-color: #dc3545;
+}
+
+
+#modalMatricula .modal-content,
+#modalDetalleMatricula .modal-content,
+#modalRetirarAsignatura .modal-content,
+#modalCancelarMatricula .modal-content {
+    border: none;
+    border-radius: 12px;
+}
+
+.titulo-formulario {
+    color: #006b3f;
+    font-weight: bold;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #dee2e6;
+    margin-bottom: 20px;
+}
+
+
+#modalMatricula .modal-dialog,
+#modalDetalleMatricula .modal-dialog {
+    max-height: calc(100vh - 30px);
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+#modalMatricula .modal-content,
+#modalDetalleMatricula .modal-content {
+    max-height: calc(100vh - 30px);
+    display: flex;
+    flex-direction: column;
+}
+
+#modalMatricula form {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    overflow: hidden;
+}
+
+#modalMatricula .modal-body,
+#modalDetalleMatricula .modal-body {
+    overflow-y: auto;
+    overflow-x: hidden;
+    min-height: 0;
+    flex: 1 1 auto;
+}
+
+#modalMatricula .modal-footer,
+#modalDetalleMatricula .modal-footer {
+    flex-shrink: 0;
+    background-color: #ffffff;
+}
+
+
+.contenedor-secciones-matricula {
+    max-height: 300px;
+    overflow-y: auto;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.resumen-matricula {
+    background-color: #e5f2eb;
+    padding: 16px;
+    border-radius: 8px;
+    height: 100%;
+}
+
+.resumen-matricula span {
+    color: #666;
+}
+
+.resumen-matricula h4 {
+    color: #006b3f;
+    font-weight: bold;
+    margin: 8px 0 0;
+}
+
+
+.detalle-matricula-tabla {
+    width: 100%;
+}
+
+.detalle-matricula-tabla th {
+    background-color: #e5f2eb;
+    color: #006b3f;
+    padding: 12px;
+}
+
+.detalle-matricula-tabla td {
+    padding: 12px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+@media (max-width: 768px) {
+
+    .encabezado-matriculas {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .btn-registrar-matricula {
+        width: 100%;
+    }
+
+    .contenedor-tabla-matriculas {
+        padding: 18px;
+    }
+
+}

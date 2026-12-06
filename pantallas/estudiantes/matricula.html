@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Automatrícula</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/estudiante.css">
+    <link rel="stylesheet" href="../../css/estudiante_matricula.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark barra-navegacion">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="inicio.html">
+                Sistema de Matrícula UNAH
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menuNavegacion">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuNavegacion">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="inicio.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="matricula.html">Matrícula</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="historial_academico.html">Historial académico</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="perfil.html">Mi perfil</a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3">
+                        <button class="btn btn-cerrar-sesion" id="btnCerrarSesion">
+                            <i class="bi bi-box-arrow-right"></i>
+                            Cerrar sesión
+                        </button>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-5">
+
+        <section class="encabezado-matricula mb-4">
+            <h2><i class="bi bi-journal-check"></i> Automatrícula</h2>
+            <p>
+                Selecciona el período académico y las secciones que deseas matricular.
+            </p>
+        </section>
+
+        <div id="mensajeGeneral" class="alert d-none" role="alert"></div>
+
+        <section class="tarjeta-periodo mb-4">
+
+            <label for="periodoSeleccionado" class="form-label">
+                <i class="bi bi-calendar-event"></i>
+                Período académico
+            </label>
+
+            <select class="form-select" id="periodoSeleccionado">
+                <option value="">Cargando períodos...</option>
+            </select>
+
+            <div id="informacionPeriodo" class="informacion-periodo mt-3">
+                Selecciona un período para consultar sus secciones.
+            </div>
+
+        </section>
+
+        <section class="mb-4">
+
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+                <h4 class="titulo-seccion mb-0">Secciones disponibles</h4>
+
+                <span class="contador-secciones" id="contadorSecciones">
+                    0 secciones
+                </span>
+            </div>
+
+            <div id="contenedorSecciones" class="row g-4">
+
+                <div class="col-12">
+                    <div class="mensaje-vacio">
+                        <i class="bi bi-calendar2-week"></i>
+                        <p>Selecciona un período para visualizar las secciones.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="resumen-matricula">
+
+            <div class="resumen-encabezado">
+                <h4>
+                    <i class="bi bi-clipboard-check"></i>
+                    Resumen de matrícula
+                </h4>
+            </div>
+
+            <div class="row g-3">
+
+                <div class="col-md-4">
+                    <div class="dato-resumen">
+                        <span>Secciones seleccionadas</span>
+                        <strong id="totalSecciones">0</strong>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="dato-resumen">
+                        <span>Total de créditos</span>
+                        <strong id="totalCreditos">0</strong>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="dato-resumen">
+                        <span>Máximo de créditos</span>
+                        <strong id="creditosMaximos">0</strong>
+                    </div>
+                </div>
+
+            </div>
+
+            <div id="mensajeResumen" class="mt-3"></div>
+
+            <div class="d-flex justify-content-end mt-4">
+                <button class="btn btn-confirmar-matricula" id="btnConfirmarMatricula" disabled>
+                    <i class="bi bi-check-circle"></i>
+                    Confirmar matrícula
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <div class="modal fade" id="modalResultadoMatricula" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Resultado de matrícula</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                        aria-label="Cerrar"></button>
+                </div>
+
+                <div class="modal-body" id="contenidoResultadoMatricula"></div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-acceso" data-bs-dismiss="modal">
+                        Aceptar
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../../js/api.js"></script>
+    <script src="../../js/app.js"></script>
+    <script src="../../css/estudiante_matricula.css"></script>
+    <script src="../../js/estudiante_matricula.js"></script>
+
+</body>
+</html>

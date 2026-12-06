@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Historial Académico</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/estudiante.css">
+    <link rel="stylesheet" href="../../css/estudiante_historial.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark barra-navegacion">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="inicio.html">
+                Sistema de Matrícula UNAH
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menuNavegacion">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuNavegacion">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="inicio.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="matricula.html">Matrícula</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="historial_academico.html">Historial académico</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="perfil.html">Mi perfil</a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3">
+                        <button class="btn btn-cerrar-sesion" id="btnCerrarSesion">
+                            <i class="bi bi-box-arrow-right"></i>
+                            Cerrar sesión
+                        </button>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-5">
+
+        <section class="encabezado-historial mb-4">
+            <h2><i class="bi bi-mortarboard"></i> Historial académico</h2>
+            <p>Consulta tus matrículas, asignaturas y créditos registrados.</p>
+        </section>
+
+        <div id="mensajeHistorial" class="alert d-none"></div>
+
+        <section class="row g-4 mb-4">
+
+            <div class="col-md-4">
+                <div class="tarjeta-estadistica">
+                    <div class="icono-estadistica">
+                        <i class="bi bi-journal-check"></i>
+                    </div>
+                    <div>
+                        <span>Matrículas registradas</span>
+                        <strong id="totalMatriculas">0</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="tarjeta-estadistica">
+                    <div class="icono-estadistica">
+                        <i class="bi bi-book"></i>
+                    </div>
+                    <div>
+                        <span>Asignaturas registradas</span>
+                        <strong id="totalAsignaturas">0</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="tarjeta-estadistica">
+                    <div class="icono-estadistica">
+                        <i class="bi bi-award"></i>
+                    </div>
+                    <div>
+                        <span>Créditos matriculados</span>
+                        <strong id="totalCreditos">0</strong>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="contenedor-historial">
+
+            <div class="encabezado-tabla">
+                <div>
+                    <h4>Mis matrículas</h4>
+                    <p>Detalle de tus períodos académicos y asignaturas.</p>
+                </div>
+
+                <button class="btn btn-actualizar" id="btnActualizarHistorial">
+                    <i class="bi bi-arrow-clockwise"></i>
+                    Actualizar
+                </button>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table tabla-historial align-middle">
+                    <thead>
+                        <tr>
+                            <th>Código</th>
+                            <th>Período</th>
+                            <th>Fecha</th>
+                            <th>Asignaturas</th>
+                            <th>Créditos</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tablaHistorial">
+                        <tr>
+                            <td colspan="7" class="text-center py-4">
+                                Cargando historial académico...
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+
+    <div class="modal fade" id="modalDetalleHistorial" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Detalle de matrícula</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                        aria-label="Cerrar"></button>
+                </div>
+
+                <div class="modal-body" id="contenidoDetalleHistorial"></div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-acceso" data-bs-dismiss="modal">
+                        Cerrar
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../../js/api.js"></script>
+    <script src="../../js/app.js"></script>
+    <script src="../../js/estudiante.js"></script>
+    <script src="../../js/estudiante_historial.js"></script>
+
+</body>
+</html>

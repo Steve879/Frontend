@@ -1,0 +1,208 @@
+.encabezado-secciones {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.encabezado-secciones h2 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.encabezado-secciones p {
+    color: #666;
+    margin-bottom: 0;
+}
+
+
+.btn-registrar-seccion {
+    background-color: #006b3f;
+    color: #ffffff;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.btn-registrar-seccion:hover {
+    background-color: #004d2c;
+    color: #ffffff;
+}
+
+
+
+.tarjeta-estadistica {
+    border: none;
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    height: 100%;
+}
+
+.tarjeta-estadistica .card-body {
+    padding: 25px;
+}
+
+.icono-estadistica {
+    width: 48px;
+    height: 48px;
+    background-color: #e5f2eb;
+    color: #006b3f;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.tarjeta-estadistica h6 {
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.tarjeta-estadistica h3 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+
+.contenedor-tabla-secciones {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.encabezado-tabla h4 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.encabezado-tabla p {
+    color: #666;
+    margin-bottom: 22px;
+}
+
+
+.tabla-secciones {
+    margin-bottom: 0;
+}
+
+.tabla-secciones thead th {
+    background-color: #e5f2eb;
+    color: #006b3f;
+    white-space: nowrap;
+    padding: 14px;
+}
+
+.tabla-secciones tbody td {
+    padding: 14px;
+}
+
+
+.tabla-secciones .btn {
+    margin-right: 5px;
+}
+
+
+#modalSeccion .modal-content {
+    border: none;
+    border-radius: 12px;
+}
+
+#modalSeccion .modal-header {
+    padding: 20px;
+}
+
+#modalSeccion .modal-title {
+    font-weight: 600;
+}
+
+#modalSeccion .modal-body {
+    padding: 20px;
+}
+
+#modalSeccion .form-label {
+    font-weight: 600;
+}
+
+#modalSeccion .form-control,
+#modalSeccion .form-select {
+    padding: 10px 12px;
+}
+
+#modalSeccion .titulo-formulario {
+    color: #006b3f;
+    font-weight: bold;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+#modalSeccion .modal-footer {
+    padding: 15px 20px;
+}
+
+
+.fila-horario {
+    background-color: #f8faf9;
+    padding: 12px;
+    border-radius: 8px;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+
+@media (max-width: 768px) {
+
+    .encabezado-secciones {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .btn-registrar-seccion {
+        width: 100%;
+    }
+
+    .contenedor-tabla-secciones {
+        padding: 18px;
+    }
+
+}
+
+
+#modalSeccion .modal-dialog {
+    max-height: calc(100vh - 30px);
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+#modalSeccion .modal-content {
+    max-height: calc(100vh - 30px);
+    display: flex;
+    flex-direction: column;
+}
+
+#modalSeccion form {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    overflow: hidden;
+}
+
+#modalSeccion .modal-body {
+    overflow-y: auto;
+    overflow-x: hidden;
+    min-height: 0;
+    flex: 1 1 auto;
+}
+
+#modalSeccion .modal-footer {
+    flex-shrink: 0;
+    background-color: #ffffff;
+}

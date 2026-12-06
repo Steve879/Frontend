@@ -1,0 +1,220 @@
+
+.encabezado-matricula {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    border-left: 6px solid #006b3f;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.encabezado-matricula h2 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.encabezado-matricula p {
+    color: #666;
+    margin-bottom: 0;
+}
+
+.tarjeta-periodo,
+.resumen-matricula {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.tarjeta-periodo .form-label {
+    color: #006b3f;
+    font-weight: bold;
+}
+
+.tarjeta-periodo .form-select {
+    max-width: 500px;
+    padding: 11px;
+}
+
+.informacion-periodo {
+    color: #666;
+    font-size: 14px;
+}
+
+.titulo-seccion {
+    color: #006b3f;
+    font-weight: bold;
+}
+
+.contador-secciones {
+    background-color: #e5f2eb;
+    color: #006b3f;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.tarjeta-seccion {
+    height: 100%;
+    background-color: #ffffff;
+    border: 1px solid #e2e9e4;
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tarjeta-seccion:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.09);
+}
+
+.tarjeta-seccion.seleccionada {
+    border: 2px solid #006b3f;
+    background-color: #f5fbf7;
+}
+
+.tarjeta-seccion h5 {
+    color: #006b3f;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.codigo-asignatura {
+    color: #777;
+    font-size: 13px;
+}
+
+.datos-seccion {
+    margin-top: 17px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.datos-seccion p {
+    margin: 0;
+    color: #555;
+    font-size: 14px;
+}
+
+.datos-seccion i {
+    color: #006b3f;
+    width: 20px;
+}
+
+.etiqueta-cupos {
+    display: inline-block;
+    background-color: #e5f2eb;
+    color: #006b3f;
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.seleccion-seccion {
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #006b3f;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.seleccion-seccion input {
+    width: 18px;
+    height: 18px;
+    accent-color: #006b3f;
+    cursor: pointer;
+}
+
+.seleccion-seccion input:disabled {
+    cursor: not-allowed;
+}
+
+.mensaje-vacio {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    border-radius: 12px;
+    text-align: center;
+    color: #777;
+}
+
+.mensaje-vacio i {
+    display: block;
+    color: #006b3f;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.mensaje-vacio p {
+    margin-bottom: 0;
+}
+
+.resumen-encabezado {
+    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.resumen-encabezado h4 {
+    color: #006b3f;
+    font-weight: bold;
+    margin: 0;
+}
+
+.dato-resumen {
+    height: 100%;
+    padding: 18px;
+    background-color: #f4f7f5;
+    border-radius: 9px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.dato-resumen span {
+    color: #666;
+    font-size: 14px;
+}
+
+.dato-resumen strong {
+    color: #006b3f;
+    font-size: 25px;
+}
+
+.btn-confirmar-matricula {
+    background-color: #006b3f;
+    color: #ffffff;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-confirmar-matricula:hover:not(:disabled) {
+    background-color: #004d2c;
+    color: #ffffff;
+}
+
+.btn-confirmar-matricula:disabled {
+    background-color: #9aafa3;
+    color: #ffffff;
+    cursor: not-allowed;
+}
+
+@media (max-width: 576px) {
+    .encabezado-matricula,
+    .tarjeta-periodo,
+    .resumen-matricula {
+        padding: 20px;
+    }
+
+    .btn-confirmar-matricula {
+        width: 100%;
+    }
+}

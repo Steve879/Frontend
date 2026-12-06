@@ -1,0 +1,183 @@
+
+.encabezado-historial {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    border-left: 6px solid #006b3f;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.encabezado-historial h2 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.encabezado-historial p {
+    color: #666;
+    margin-bottom: 0;
+}
+
+.tarjeta-estadistica {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    height: 100%;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.icono-estadistica {
+    width: 55px;
+    height: 55px;
+    border-radius: 10px;
+    background-color: #e5f2eb;
+    color: #006b3f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    flex-shrink: 0;
+}
+
+.tarjeta-estadistica span {
+    display: block;
+    color: #666;
+    font-size: 14px;
+}
+
+.tarjeta-estadistica strong {
+    display: block;
+    color: #006b3f;
+    font-size: 27px;
+}
+
+.contenedor-historial {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.encabezado-tabla {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.encabezado-tabla h4 {
+    color: #006b3f;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.encabezado-tabla p {
+    color: #777;
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+.btn-actualizar {
+    background-color: #e5f2eb;
+    color: #006b3f;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn-actualizar:hover {
+    background-color: #cce6d7;
+    color: #004d2c;
+}
+
+.tabla-historial {
+    margin-bottom: 0;
+}
+
+.tabla-historial thead th {
+    background-color: #e5f2eb;
+    color: #006b3f;
+    font-weight: bold;
+    white-space: nowrap;
+    padding: 14px;
+}
+
+.tabla-historial tbody td {
+    padding: 14px;
+    color: #555;
+}
+
+.estado-matricula {
+    display: inline-block;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.estado-confirmada {
+    background-color: #e5f2eb;
+    color: #006b3f;
+}
+
+.estado-parcial {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.estado-cancelada {
+    background-color: #f8d7da;
+    color: #842029;
+}
+
+.btn-detalle-historial {
+    background-color: #e5f2eb;
+    color: #006b3f;
+    border: none;
+    border-radius: 6px;
+    padding: 7px 11px;
+}
+
+.btn-detalle-historial:hover {
+    background-color: #cce6d7;
+    color: #004d2c;
+}
+
+.detalle-matricula {
+    border: 1px solid #e5e9e6;
+    border-radius: 9px;
+    padding: 17px;
+    margin-bottom: 14px;
+}
+
+.detalle-matricula h6 {
+    color: #006b3f;
+    font-weight: bold;
+}
+
+.detalle-matricula p {
+    margin-bottom: 7px;
+    color: #555;
+}
+
+.detalle-matricula:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 576px) {
+    .encabezado-historial,
+    .contenedor-historial {
+        padding: 20px;
+    }
+
+    .tarjeta-estadistica {
+        padding: 18px;
+    }
+}
